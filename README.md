@@ -260,8 +260,8 @@ The reference photograph is not bundled with the site.
 
 The biography includes the Georgia Tech B.S. and M.S. in Computer Science,
 current RSI research, and experience with LLM agents and reinforcement learning
-at ZTE. It records a first-author paper under review at NAACL and the current
-team-matching stage for Google's 2027 SWE internship.
+at ZTE. It records a first-author paper under review at NAACL and the summer 2027
+software engineering internship with Google Cloud's BigQuery team in Kirkland, WA.
 
 Projects retain three subject groups: **ML & AI** (Claim2Code and LBM), **SWE**
 (NASA Explorer, HealthTracker, ATLSFW), and **C & Systems** (Pacman GBA).
